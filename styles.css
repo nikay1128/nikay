@@ -1,0 +1,35 @@
+ body {
+	background-color: #CCCCFF;
+	font-family: Stencil;
+}
+
+h1 {
+	color: #000099;
+	font-family: Goudy Stout;
+	text-align:  center;
+}
+
+h4 {
+	text-align:  center;
+}
+
+div {
+	display: flex;
+	background-color: #6699FF;
+	width: 900px;
+	margin: 0 auto;
+	text-align: center;
+	padding: 20px;
+	border-radius: 14px
+
+}
+
+button {
+	display: block;
+	margin: 40px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: #000099;
+	color: #B7CCFF;
+	cursor: pointer;
+}
